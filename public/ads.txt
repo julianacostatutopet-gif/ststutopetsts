@@ -1,0 +1,3 @@
+# TutoPet - Google AdSense ads.txt
+# Substitua o seu ID de editor abaixo quando receber do Google
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
